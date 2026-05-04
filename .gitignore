@@ -1,0 +1,5 @@
+backend/__pycache__/
+*.pyc
+database/*.db
+uploads/*
+!uploads/.gitkeep
